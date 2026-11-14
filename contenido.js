@@ -39,10 +39,30 @@ const SITIO = {
 
   // ── 3. PUBLICACIONES: artículos y libros ─────────────────────
   publicaciones: [
-    { etiqueta: "Libro", fecha: "2026-03",
-      titulo_es: "Lorempsur indoor", titulo_en: "Loremsum outdoor",
-      texto_es: "Sitamet dolux camet ipsun", texto_en: "Ametic dolor tecum ipsin",
+    { etiqueta: "Libro", fecha: "2025",
+      titulo_es: "Soledad no deseada: claves para la acción municipal", titulo_en: "Soledad no deseada: claves para la acción municipal",
+      texto_es: "Esteban Sánchez Moreno y J. Guillermo Fouce, Editorial Catarata. Instituto Universitario de Desarrollo y Cooperación. UCM. Fundación psicología sin fronteras. ISSN 978-84-1067-070-9", texto_en: "Esteban Sánchez Moreno and J. Guillermo Fouce, Catarata Publishing House. University Institute for Development and Cooperation (UCM). Psychology Without Borders Foundation. ISSN 978-84-1067-070-9.",
       enlace: "https://www.ejemplo.com", archivo: "", imagen: "" },
+
+    { etiqueta: "Libro", fecha: "2025",
+      titulo_es: "Sin hogarismo y fracturas sociales en España", titulo_en: "Sin hogarismo y fracturas sociales en España",
+      texto_es: "Iria Noa de la Fuente- Roldan, Esteban Sánchez Moreno, J. Guillermo Fouce (coords.) Editorial Catarata. Instituto Universitario de Desarrollo y Cooperación. UCM. Fundación psicología sin fronteras. ISSN 978-84-1067-302-1", texto_en: "Iria Noa de la Fuente-Roldán, Esteban Sánchez Moreno and J. Guillermo Fouce (eds.). Catarata Publishing House. University Institute for Development and Cooperation (UCM). Psychology Without Borders Foundation. 2025. ISSN 978-84-1067-302-1",
+      enlace: "", archivo: "", imagen: "" },
+
+    { etiqueta: "Libro", fecha: "",
+      titulo_es: "", titulo_en: "",
+      texto_es: "", texto_en: "",
+      enlace: "", archivo: "", imagen: "" },
+
+    { etiqueta: "Libro", fecha: "",
+      titulo_es: "", titulo_en: "",
+      texto_es: "", texto_en: "",
+      enlace: "", archivo: "", imagen: "" },
+
+    { etiqueta: "Libro", fecha: "",
+      titulo_es: "", titulo_en: "",
+      texto_es: "", texto_en: "",
+      enlace: "", archivo: "", imagen: "" },
 
     { etiqueta: "Artículo", fecha: "2025-11",
       titulo_es: "Tecum lorex", titulo_en: "Ipsin dolux",
