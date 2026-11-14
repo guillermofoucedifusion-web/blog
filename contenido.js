@@ -15,11 +15,11 @@ const SITIO = {
   // ── 1. DATOS GENERALES (portada y contacto) ──────────────────
   general: {
     nombre:   "Guillermo Fouce",
-    cargo_es: "Psicólogo",
-    cargo_en: "Psychologist",
-    lema_es:  "Camet ipsun tecum lorex",
-    lema_en:  "Ametic dolor tecum ipsin",
-    bio_es:   "Lorempsur indoor sitamet dolux",
+    cargo_es: "Psicólogo Social",
+    cargo_en: "Social Psychologist",
+    lema_es:  "Psicología Sin Fronteras, psicología y solidaridad",
+    lema_en:  "Psicología Sino Fronteras, pshycology and solidarity",
+    bio_es:   "Me apasiona la psicología y es mi vocación, una psicología comprometida con los que sufren; me encanta el cine y la música, bailar, viajar, leer… me apasiona la vida y disfrutarla y hago de mi vida un compromiso por un mundo más justo, por la igualdad, por la solidaridad y la empatía, por romper fronteras y barreras",
     bio_en:   "Loremsum outdoor ametic dolor",
     foto:     "media/foto facebook.jpeg",                       // ej: "media/foto.jpg"
     cv:       "",                       // ej: "media/curriculum.pdf"
@@ -30,9 +30,11 @@ const SITIO = {
   // ── 2. REDES SOCIALES (una por línea) ────────────────────────
   redes: [
     { nombre: "LinkedIn",     enlace: "https://www.linkedin.com" },
+    { nombre: "X",     enlace: "https://www.linkedin.com" },
+    { nombre: "Threads",     enlace: "https://www.linkedin.com" },
     { nombre: "Instagram",    enlace: "https://www.instagram.com" },
     { nombre: "YouTube",      enlace: "https://www.youtube.com" },
-    { nombre: "ResearchGate", enlace: "https://www.researchgate.net" }
+    { nombre: "Facebook", enlace: "https://www.researchgate.net" }
   ],
 
   // ── 3. PUBLICACIONES: artículos y libros ─────────────────────
