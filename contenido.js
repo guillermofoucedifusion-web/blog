@@ -14,27 +14,27 @@ const SITIO = {
 
   // ── 1. DATOS GENERALES (portada y contacto) ──────────────────
   general: {
-    nombre:   "Guillermo Fouce",
+    nombre:   "José Guillermo Fouce",
     cargo_es: "Psicólogo Social",
     cargo_en: "Social Psychologist",
     lema_es:  "Psicología Sin Fronteras, psicología y solidaridad",
-    lema_en:  "Psicología Sino Fronteras, pshycology and solidarity",
-    bio_es:   "Me apasiona la psicología y es mi vocación, una psicología comprometida con los que sufren; me encanta el cine y la música, bailar, viajar, leer… me apasiona la vida y disfrutarla y hago de mi vida un compromiso por un mundo más justo, por la igualdad, por la solidaridad y la empatía, por romper fronteras y barreras",
+    lema_en:  "Psicología Sin Fronteras, pshycology and solidarity",
+    bio_es:   "Loremsur indoor americ",
     bio_en:   "Loremsum outdoor ametic dolor",
     foto:     "media/foto facebook.jpeg",                       // ej: "media/foto.jpg"
     cv:       "",                       // ej: "media/curriculum.pdf"
     email:    "guillermofouce.difusion@gmail.com",
-    color:    "#232a5c"                 // color principal de la web
+    color:    "#800080"                 // color principal de la web
   },
 
   // ── 2. REDES SOCIALES (una por línea) ────────────────────────
   redes: [
-    { nombre: "LinkedIn",     enlace: "https://www.linkedin.com" },
-    { nombre: "X",     enlace: "https://www.linkedin.com" },
-    { nombre: "Threads",     enlace: "https://www.linkedin.com" },
-    { nombre: "Instagram",    enlace: "https://www.instagram.com" },
+    { nombre: "LinkedIn",     enlace: "https://www.linkedin.com/in/guillermo-fouce-fernandez-43b749331?utm_source=share_via&utm_content=profile&utm_medium=member_ios" },
+    { nombre: "X",     enlace: "https://x.com/gfouce?s=11&t=o-3D02RnwDk66vuUs1JvpQ" },
+    { nombre: "Threads",     enlace: "https://www.threads.com/@guillermofouce?invite=0" },
+    { nombre: "Instagram",    enlace: "https://www.instagram.com/guillermofouce?srtk=MXgzejVkamN5ZGIxdw%3D%3D&utm_source=qr" },
     { nombre: "YouTube",      enlace: "https://www.youtube.com" },
-    { nombre: "Facebook", enlace: "https://www.researchgate.net" }
+    { nombre: "Facebook", enlace: "https://www.facebook.com/share/1CLbFWYnv3/?mibextid=wwXIfr" }
   ],
 
   // ── 3. PUBLICACIONES: artículos y libros ─────────────────────
