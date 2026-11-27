@@ -42,7 +42,7 @@ const SITIO = {
     { etiqueta: "Libro", fecha: "2025",
       titulo_es: "Soledad no deseada: claves para la acción municipal", titulo_en: "Soledad no deseada: claves para la acción municipal",
       texto_es: "Esteban Sánchez Moreno y J. Guillermo Fouce, Editorial Catarata. Instituto Universitario de Desarrollo y Cooperación. UCM. Fundación psicología sin fronteras. ISSN 978-84-1067-070-9", texto_en: "Esteban Sánchez Moreno and J. Guillermo Fouce, Catarata Publishing House. University Institute for Development and Cooperation (UCM). Psychology Without Borders Foundation. ISSN 978-84-1067-070-9.",
-      enlace: "https://www.ejemplo.com", archivo: "", imagen: "" },
+      enlace: "Soledad no deseada | Varios autores | Casa del Libro https://share.google/VLlqwSS7bXMoarWQF", archivo: "", imagen: "" },
 
     { etiqueta: "Libro", fecha: "2025",
       titulo_es: "Sin hogarismo y fracturas sociales en España", titulo_en: "Sin hogarismo y fracturas sociales en España",
