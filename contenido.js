@@ -46,8 +46,8 @@ const SITIO = {
 
     { etiqueta: "Libro", fecha: "2025",
       titulo_es: "Sin hogarismo y fracturas sociales en España", titulo_en: "Sin hogarismo y fracturas sociales en España",
-      texto_es: "Iria Noa de la Fuente- Roldan, Esteban Sánchez Moreno, J. Guillermo Fouce (coords.) Editorial Catarata. Instituto Universitario de Desarrollo y Cooperación. UCM. Fundación psicología sin fronteras. ISSN 978-84-1067-302-1", texto_en: "Iria Noa de la Fuente-Roldán, Esteban Sánchez Moreno and J. Guillermo Fouce (eds.). Catarata Publishing House. University Institute for Development and Cooperation (UCM). Psychology Without Borders Foundation. 2025. ISSN 978-84-1067-302-1",
-      enlace: "", archivo: "", imagen: "" },
+      texto_es: "Iria Noa de la Fuente- Roldan, Esteban Editorial Catarata. Instituto Universitario de Desarrollo y Cooperación. UCM. Fundación psicología sin fronteras. ISSN 978-84-1067-302-1", texto_en: "Iria Noa de la Fuente-Roldán, Esteban Sánchez Moreno and J. Guillermo Fouce (eds.). Catarata Publishing House. University Institute for Development and Cooperation (UCM). Psychology Without Borders Foundation. 2025. ISSN 978-84-1067-302-1",
+      enlace: "https://www.catarata.org/libro/sinhogarismo-y-fracturas-sociales-en-espana_161047/", archivo: "", imagen: "" },
 
     { etiqueta: "Libro", fecha: "",
       titulo_es: "", titulo_en: "",
@@ -67,7 +67,7 @@ const SITIO = {
     { etiqueta: "Artículo", fecha: "2025-11",
       titulo_es: "Colaboraciones a lo largo de los años", titulo_en: "Colaborations over the years",
       texto_es: "Un listado de todas las colaboraciones y articulos de prensa hechos en toda mi carrera", texto_en: "Tecum ametic lorex dolor",
-      enlace: "", archivo: "media/Listado de enlaces de colaboraciones a lo largo de los años.pdf", imagen: "" },
+      enlace: "", archivo: "", imagen: "" },
 
     { etiqueta: "Artículo", fecha: "2025-06",
       titulo_es: "Camet ipsun", titulo_en: "Sitamet lorex",
@@ -77,15 +77,10 @@ const SITIO = {
 
   // ── 4. PRENSA ESCRITA ────────────────────────────────────────
   prensa: [
-    { etiqueta: "Entrevista", fecha: "2026-01",
-      titulo_es: "Dolux sitamet", titulo_en: "Ametic tecum",
-      texto_es: "Lorex ipsun camet indoor", texto_en: "Dolor ipsin loremsum outdoor",
-      enlace: "https://www.ejemplo.com", archivo: "", imagen: "" },
-
-    { etiqueta: "Opinión", fecha: "2025-09",
-      titulo_es: "Ipsun lorempsur", titulo_en: "Dolor camet",
-      texto_es: "Tecum dolux sitamet lorex", texto_en: "Ipsin ametic loremsum tecum",
-      enlace: "https://www.ejemplo.com", archivo: "", imagen: "" }
+    { etiqueta: "Entrevista", fecha: "2/11/2026",
+      titulo_es: "Colaboraciones a lo largo de los añost", titulo_en: "Colaborations over the years",
+      texto_es: "Un listado de todas las colaboraciones y articulos de prensa que he hecho en toda mi carrerara", texto_en: "A comprehensive list of all the collaborations and press articles I have been featured in throughout my career.",
+      enlace: "", archivo: "media/Listado de enlaces de colaboraciones a lo largo de los años.pdf", imagen: "" },
   ],
 
   // ── 5. VÍDEOS (enlace de YouTube o archivo .mp4 en media) ────
