@@ -42,7 +42,7 @@ const SITIO = {
     { etiqueta: "Libro", fecha: "2025",
       titulo_es: "Soledad no deseada: claves para la acción municipal", titulo_en: "Soledad no deseada: claves para la acción municipal",
       texto_es: "Esteban Sánchez Moreno y J. Guillermo Fouce, Editorial Catarata. Instituto Universitario de Desarrollo y Cooperación. UCM. Fundación psicología sin fronteras. ISSN 978-84-1067-070-9", texto_en: "Esteban Sánchez Moreno and J. Guillermo Fouce, Catarata Publishing House. University Institute for Development and Cooperation (UCM). Psychology Without Borders Foundation. ISSN 978-84-1067-070-9.",
-      enlace: "https://share.google/VLlqwSS7bXMoarWQF", archivo: "", imagen: "" },
+      enlace: "https://share.google/VLlqwSS7bXMoarWQF", archivo: "", imagen: "media/D_NQ_NP_888672-MLA79741009889_102024-O.webp" },
 
     { etiqueta: "Libro", fecha: "2025",
       titulo_es: "Sin hogarismo y fracturas sociales en España", titulo_en: "Sin hogarismo y fracturas sociales en España",
@@ -65,8 +65,8 @@ const SITIO = {
       enlace: "", archivo: "", imagen: "" },
 
     { etiqueta: "Artículo", fecha: "2025-11",
-      titulo_es: "Tecum lorex", titulo_en: "Ipsin dolux",
-      texto_es: "Dolux camet sitamet ipsun", texto_en: "Tecum ametic lorex dolor",
+      titulo_es: "Colaboraciones a lo largo de los años", titulo_en: "Colaborations over the years",
+      texto_es: "Un listado de todas las colaboraciones y articulos de prensa hechos en toda mi carrera", texto_en: "Tecum ametic lorex dolor",
       enlace: "https://www.ejemplo.com", archivo: "media/Listado de enlaces de colaboraciones a lo largo de los años.pdf", imagen: "" },
 
     { etiqueta: "Artículo", fecha: "2025-06",
