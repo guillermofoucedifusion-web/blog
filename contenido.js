@@ -67,12 +67,12 @@ const SITIO = {
     { etiqueta: "Artículo", fecha: "2025-11",
       titulo_es: "Colaboraciones a lo largo de los años", titulo_en: "Colaborations over the years",
       texto_es: "Un listado de todas las colaboraciones y articulos de prensa hechos en toda mi carrera", texto_en: "Tecum ametic lorex dolor",
-      enlace: "https://www.ejemplo.com", archivo: "media/Listado de enlaces de colaboraciones a lo largo de los años.pdf", imagen: "" },
+      enlace: "", archivo: "media/Listado de enlaces de colaboraciones a lo largo de los años.pdf", imagen: "" },
 
     { etiqueta: "Artículo", fecha: "2025-06",
       titulo_es: "Camet ipsun", titulo_en: "Sitamet lorex",
       texto_es: "Indoor lorempsur dolux tecum", texto_en: "Outdoor loremsum ipsin ametic",
-      enlace: "https://www.ejemplo.com", archivo: "", imagen: "" }
+      enlace: "", archivo: "", imagen: "" }
   ],
 
   // ── 4. PRENSA ESCRITA ────────────────────────────────────────
