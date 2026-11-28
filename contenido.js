@@ -47,7 +47,7 @@ const SITIO = {
     { etiqueta: "Libro", fecha: "2025",
       titulo_es: "Sin hogarismo y fracturas sociales en España", titulo_en: "Sin hogarismo y fracturas sociales en España",
       texto_es: "Iria Noa de la Fuente- Roldan, Esteban Editorial Catarata. Instituto Universitario de Desarrollo y Cooperación. UCM. Fundación psicología sin fronteras. ISSN 978-84-1067-302-1", texto_en: "Iria Noa de la Fuente-Roldán, Esteban Sánchez Moreno and J. Guillermo Fouce (eds.). Catarata Publishing House. University Institute for Development and Cooperation (UCM). Psychology Without Borders Foundation. 2025. ISSN 978-84-1067-302-1",
-      enlace: "https://www.catarata.org/libro/sinhogarismo-y-fracturas-sociales-en-espana_161047/", archivo: "", imagen: "" },
+      enlace: "https://www.catarata.org/libro/sinhogarismo-y-fracturas-sociales-en-espana_161047/", archivo: "", imagen: "media/Sin hogarismo y facturas socailes en España" },
 
     { etiqueta: "Libro", fecha: "",
       titulo_es: "", titulo_en: "",
