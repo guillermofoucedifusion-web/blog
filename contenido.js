@@ -67,7 +67,7 @@ const SITIO = {
     { etiqueta: "Artículo", fecha: "2025-11",
       titulo_es: "Tecum lorex", titulo_en: "Ipsin dolux",
       texto_es: "Dolux camet sitamet ipsun", texto_en: "Tecum ametic lorex dolor",
-      enlace: "https://www.ejemplo.com", archivo: "", imagen: "" },
+      enlace: "https://www.ejemplo.com", archivo: "media/Listado de enlaces de colaboraciones a lo largo de los años.pdf", imagen: "" },
 
     { etiqueta: "Artículo", fecha: "2025-06",
       titulo_es: "Camet ipsun", titulo_en: "Sitamet lorex",
