@@ -39,7 +39,7 @@ const SITIO = {
 
   // ── 3. PUBLICACIONES: artículos y libros ─────────────────────
   publicaciones: [
-    { etiqueta: "Libro", fecha: "2025",
+    { etiqueta: "Libro", fecha: "",
       titulo_es: "Soledad no deseada: claves para la acción municipal", 
       titulo_en: "Soledad no deseada: claves para la acción municipal",
       texto_es: "Esteban Sánchez Moreno y J. Guillermo Fouce, Editorial Catarata. Instituto Universitario de Desarrollo y Cooperación. UCM. Fundación psicología sin fronteras. ISSN 978-84-1067-070-9", 
@@ -47,7 +47,7 @@ const SITIO = {
       enlace: "https://share.google/VLlqwSS7bXMoarWQF", 
       archivo: "", imagen: "media/D_NQ_NP_888672-MLA79741009889_102024-O.webp" },
 
-    { etiqueta: "Libro", fecha: "2025",
+    { etiqueta: "Libro", fecha: "",
       titulo_es: "Sin hogarismo y fracturas sociales en España", 
       titulo_en: "Sin hogarismo y fracturas sociales en España",
       texto_es: "Iria Noa de la Fuente- Roldan, Esteban Editorial Catarata. Instituto Universitario de Desarrollo y Cooperación. UCM. Fundación psicología sin fronteras. ISSN 978-84-1067-302-1", 
@@ -56,8 +56,8 @@ const SITIO = {
       archivo: "", imagen: "media/Sin hogarismo y facturas socailes en España" },
 
     { etiqueta: "Libro", fecha: "",
-      titulo_es: "", 
-      titulo_en: "",
+      titulo_es: "Prevención de riesgos psicosociales y colectivos de personas trabajadoras vulnerables", 
+      titulo_en: "Prevención de riesgos psicosociales y colectivos de personas trabajadorasvulnerables",
       texto_es: "", 
       texto_en: "",
       enlace: "", 
