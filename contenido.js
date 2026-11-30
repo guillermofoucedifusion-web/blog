@@ -117,7 +117,7 @@ const SITIO = {
       texto_es: "UGT Madrid y Comunidad de Madrid. V plan director de Prevención de riesgos Laborales Comunidad de Madrid. ISBN 987-84-09-26109-3", 
       texto_en: "UGT Madrid and the Community of Madrid. Fifth Occupational Risk Prevention Master Plan for the Community of Madrid. ISBN 987-84-09-26109-3",
       enlace: "", 
-      archivo: "", imagen: "" },
+      archivo: "media/informe_final_ugt_fpsf_2020 covid y riesgos laborales.pdf", imagen: "" },
 
     { etiqueta: "Libro", fecha: "",
       titulo_es: "", 
