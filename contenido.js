@@ -69,7 +69,7 @@ const SITIO = {
       texto_es: "UGT Madrid. Instituto Regional de Seguridad y Salud en el Trabajo. CAM. ISBN 978-84-09-56906-9", 
       texto_en: "UGT Madrid. Regional Institute for Occupational Safety and Health of the Community of Madrid (CAM). ISBN: 978-84-09-56906-9.",
       enlace: "", 
-      archivo: "", imagen: "" },
+      archivo: "media/OT 0483 - ESTUDIO RIESGOS ASOCIADOS DIGITALIZACION Y PREVENCION - 250 ej (2)-1.pdf", imagen: "" },
 
     { etiqueta: "Libro", fecha: "2022",
       titulo_es: "Las universidades populares, 	un compromiso social con la ciudadanía en torno a la salud planetaria", 
