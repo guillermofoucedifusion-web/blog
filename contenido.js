@@ -61,7 +61,7 @@ const SITIO = {
       texto_es: "UGT Madrid. Instituto Regional de Seguridad y Salud en el Trabajo. CAM. ISBN 978-84-09-62658-8", 
       texto_en: "UGT Madrid. Regional Institute for Occupational Safety and Health of the Community of Madrid (CAM). ISBN: 978-84-09-62658-8.",
       enlace: "", 
-      archivo: "", imagen: "" },
+      archivo: "media/ESTUDIO-PREV-RIESGOS-PSICOSOCIALES-Y-COLECTIVOS.pdf", imagen: "" },
     
     { etiqueta: "Libro", fecha: "2023",
       titulo_es: "Estudio técnico Riesgos asociados a la digitalización y su prevención", 
