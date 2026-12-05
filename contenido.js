@@ -205,7 +205,7 @@ const SITIO = {
       texto_es: "Ediciones cooperativas. ISBN 978-987-652-033-1", 
       texto_en: "Cooperative Editions. ISBN: 978-987-652-033-1",
       enlace: "", 
-      archivo: "", imagen: "" },
+      archivo: "media/libro-cuidar-al-cuidador.pdf", imagen: "" },
       
      { etiqueta: "Libro", fecha: "",
       titulo_es: "", 
