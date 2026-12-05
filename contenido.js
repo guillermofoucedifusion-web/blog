@@ -171,7 +171,7 @@ const SITIO = {
       titulo_es: "Libro ponencias IV congreso psicología Álava", 
       titulo_en: "Libro ponencias IV congreso psicología Álava",
       texto_es: "ISBN: 978-84-947385-5-5 NUEVOS capitulo “RACISMOS Y NUEVAS ESTRATEGIAS PSICOSOCIALES PARA AFRONTARLOS - Guillermo Fouce Fernández/ Sandra Orozco-Ortega y Manuel Fco. Martínez-García 297-395. DESCONOCIDO", 
-      texto_en: "Guillermo Fouce Fernández, Sandra Orozco-Ortega, and Manuel Fco. Martínez-García. Chapter: “Racism and New Psychosocial Strategies to Address It”, pp. 297–395. Publisher: Unknown. ISBN: 978-84-947385-5-5.",
+      texto_en: "Guillermo Fouce Fernández, Sandra Orozco-Ortega, and Manuel Fco. Martínez-García. Chapter: “Racism and New Psychosocial Strategies to Address It”, pp. 297–395. Publisher: Unknown. ISBN: 978-84-947385-5-5 UNKNOWN",
       enlace: "", 
       archivo: "", imagen: "" },
       
@@ -194,8 +194,8 @@ const SITIO = {
     { etiqueta: "Libro", fecha: "2009",
       titulo_es: "Psicología y Derechos Humanos: el trabajo desarrollado desde Psicólogos Sin Fronteras Madrid", 
       titulo_en: "Psicología y Derechos Humanos: el trabajo desarrollado desde Psicólogos Sin Fronteras Madrid",
-      texto_es: "Editorial Icaria, 2004. Capítulo XI. “Voluntariado y Psicología” págs. 323-356", 
-      texto_en: "Icaria Publishing, 2004. Chapter XI: “Volunteering and Psychology”, pp. 323–356",
+      texto_es: "Editorial Icaria, 2004. Capítulo XI. “Voluntariado y Psicología” págs. 323-356 DESCONOCIDO", 
+      texto_en: "Icaria Publishing, 2004. Chapter XI: “Volunteering and Psychology”, pp. 323–356 UNKNOWN",
       enlace: "",
       archivo: "", imagen: "" },
 
