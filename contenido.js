@@ -125,7 +125,7 @@ const SITIO = {
       texto_es: "García Bustos, J.M., Fouce Fernández, J.G. y García Villameriel, L. En UGT- Madrid (Ed.), Madrid, España: Gráficas de Diego. ISBN: 978-84-09-17181-1", 
       texto_en: "García Bustos, J.M., Fouce Fernández, J.G., and García Villameriel, L. In UGT-Madrid (Ed.), Madrid, Spain: Gráficas de Diego. ISBN: 978-84-09-17181-1",
       enlace: "", 
-      archivo: "", imagen: "" },
+      archivo: "media/INFORME-mapa-riesgos-septiembre-2019.pdf", imagen: "" },
 
     { etiqueta: "Libro", fecha: "2020",
       titulo_es: "El impacto de la pandemia por Virus SARS-CoV-2 (Enfermedad por Coronavirus 019; COVID-19) en los Riesgos Laborales Psicosociales (1ª ed.)", 
