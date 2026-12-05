@@ -246,16 +246,79 @@ const SITIO = {
       texto_en: "Tirant lo Blanch Publishing House. ISBN 9788415731788. Collection: Crónica, 1st Edition / 184 pages",
       enlace: "https://editorial.tirant.com/es/libro/contra-el-olvido--relatos-de-supervivencia-durante-el-franquismo-patricia-barbadillo-grinan-9788415731788", 
       archivo: "", imagen: "" },
-      
-    { etiqueta: "Artículo", fecha: "3030",
-      titulo_es: "Colaboraciones a lo largo de los años", titulo_en: "Colaborations over the years",
-      texto_es: "Un listado de todas las colaboraciones y articulos de prensa hechos en toda mi carrera", texto_en: "Tecum ametic lorex dolor",
-      enlace: "", archivo: "", imagen: "" },
 
-    { etiqueta: "Artículo", fecha: "2025-06",
-      titulo_es: "Camet ipsun", titulo_en: "Sitamet lorex",
-      texto_es: "Indoor lorempsur dolux tecum", texto_en: "Outdoor loremsum ipsin ametic",
-      enlace: "", archivo: "", imagen: "" }
+
+    //  Apartado de Articulos dentro de publicaciones
+      
+    { etiqueta: "Artículo", fecha: "2020",
+      titulo_es: "Current status on the opinion and implantation in society of psychologists in Spain",
+      texto_es: "Anales de Psicologia Vol 36 No 1: January – April Juan Carlos Fernández Rodríguez/ Diana Pérez Arechaederra/ Ana Navea Martín/ Arturo de Bonis Cañada/ Manuel Nevado Rey/ Guillermo Fouce Fernández. ISSN: 0212-9728", 
+      texto_en: "",
+      enlace: "", 
+      archivo: "", imagen: "" },
+    
+    { etiqueta: "Artículo", fecha: "2021",
+      titulo_es: "Estudio de mapa de riesgos laborales psicosociales en la Comunidad de Madrid",
+      texto_es: "Fouce Fernández, J. G., García Bustos, J. M., & García Villameriel, L. RIPS: Revista De Investigaciones Políticas Y Sociológicas, 20(2)", 
+      texto_en: "",
+      enlace: "https://doi.org/10.15304/rips.20.2.6981", 
+      archivo: "", imagen: "" },
+
+    { etiqueta: "Artículo", fecha: "2018",
+      titulo_es: "Psicología en tiempos de crisis, psicología y derechos humanos",
+      texto_es: "Papeles del Psicólogo / Psychologist Papers. Vol. 39(3), pp. 228-235", 
+      texto_en: "",
+      enlace: "https://doi.org/10.23923/pap.psicol2018.2871", 
+      archivo: "", imagen: "" },
+
+    { etiqueta: "Artículo", fecha: "",
+      titulo_es: "Cómo enfrentar un adiós sin abrazos",
+      texto_es: "José Guillermo Fouce Fernández Tiempo de paz, ISSN 0212-8926, Nº. 137, 2020 (Ejemplar dedicado a: Pandemia: Covid-19), págs. 125-132", 
+      texto_en: "",
+      enlace: "", 
+      archivo: "", imagen: "" },
+
+    { etiqueta: "Artículo", fecha: "2013",
+      titulo_es: "La mentira como arma política",
+      texto_es: "José Guillermo Fouce Fernández Estris: revista d'educació en el lleure, ISSN 1699-1486, Nº. 193, (Ejemplar dedicado a: El valor del lleure en temps de crisi), pág. 38", 
+      texto_en: "",
+      enlace: "", 
+      archivo: "", imagen: "" },
+
+    { etiqueta: "Artículo", fecha: "1995",
+      titulo_es: "Un proyecto de intervención socio comunitaria desde la escuela el tiempo libre",
+      texto_es: "Rev. Intervención Psicosocial, ISSN 1132-0559 Colegio Oficial Psicólogos Madrid. Vol. 6, nº 2, p.249-263.", 
+      texto_en: "",
+      enlace: "", 
+      archivo: "", imagen: "" },
+
+    { etiqueta: "Artículo", fecha: "1998",
+      titulo_es: "Valoración de la calidad de un servicio de intervención en emergencias cotidianas de una gran ciudad española con respecto a accidentes de tráfico",
+      texto_es: "Clínica y salud, ISSN, 1130-5274. Vol. 9. nº 2. p. 431- 453. Colegio Oficial Psicólogos Madrid", 
+      texto_en: "",
+      enlace: "", 
+      archivo: "", imagen: "" },
+
+    { etiqueta: "Artículo", fecha: "11/2017",
+      titulo_es: "Psicología política contemporánea",
+      texto_es: "Revista de Psicología Política, I.S.S.N. 1138-0853 nº. p.21-45. Editorial Promolibro", 
+      texto_en: "",
+      enlace: "", 
+      archivo: "", imagen: "" },
+
+    { etiqueta: "Artículo", fecha: "",
+      titulo_es: "",
+      texto_es: "", 
+      texto_en: "",
+      enlace: "", 
+      archivo: "", imagen: "" },
+
+    { etiqueta: "Artículo", fecha: "",
+      titulo_es: "",
+      texto_es: "", 
+      texto_en: "",
+      enlace: "", 
+      archivo: "", imagen: "" },
   ],
 
   // ── 4. PRENSA ESCRITA ────────────────────────────────────────
