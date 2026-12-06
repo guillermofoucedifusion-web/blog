@@ -103,16 +103,16 @@ if(typeof SITIO==='undefined'){document.body.innerHTML='<p style="padding:30px">
 
 /* ═══ A. TEXTOS FIJOS DE LA WEB (botones, pestañas) en español e inglés ═══ */
 const UI={
- es:{inicio:'Inicio',publicaciones:'Publicaciones',prensa:'Prensa',videos:'Vídeos',propuestas:'Propuestas',trayectoria:'Trayectoria',contacto:'Contacto',
+ es:{inicio:'Inicio',publicaciones:'Publicaciones',prensa:'Prensa',videos:'Vídeos',trayectoria:'Trayectoria',contacto:'Contacto',
   buscar:'Buscar…',todos:'Todos',abrir:'Abrir enlace',ver:'Ver vídeo',vacio:'Sin resultados',cv:'Descargar CV',ultimo:'Lo último',escribir:'Escribir un correo',redes:'Redes sociales y contacto',novid:'Añade un enlace de YouTube o un archivo .mp4',
-  sub:{publicaciones:'Artículos y libros',prensa:'Apariciones en prensa escrita',videos:'Entrevistas y conferencias',propuestas:'Comentarios y propuestas',trayectoria:'Formación y experiencia'}},
- en:{inicio:'Home',publicaciones:'Publications',prensa:'Press',videos:'Videos',propuestas:'Proposals',trayectoria:'Career',contacto:'Contact',
+  sub:{publicaciones:'Artículos y libros',prensa:'Apariciones en prensa escrita',videos:'Entrevistas y conferencias',trayectoria:'Formación y experiencia'}},
+ en:{inicio:'Home',publicaciones:'Publications',prensa:'Press',videos:'Videos',trayectoria:'Career',contacto:'Contact',
   buscar:'Search…',todos:'All',abrir:'Open link',ver:'Watch video',vacio:'No results',cv:'Download CV',ultimo:'Latest',escribir:'Send an email',redes:'Social media and contact',novid:'Add a YouTube link or an .mp4 file',
-  sub:{publicaciones:'Articles and books',prensa:'Press coverage',videos:'Interviews and talks',propuestas:'Comments and proposals',trayectoria:'Education and experience'}}
+  sub:{publicaciones:'Articles and books',prensa:'Press coverage',videos:'Interviews and talks',trayectoria:'Education and experience'}}
 };
-const SEC=['publicaciones','prensa','videos','propuestas','trayectoria'];
+const SEC=['publicaciones','prensa','videos','trayectoria'];
 const VISTAS=['inicio',...SEC,'contacto'];
-const ICO={publicaciones:'📖',prensa:'📰',videos:'🎬',propuestas:'💡',trayectoria:'🎓'};
+const ICO={publicaciones:'📖',prensa:'📰',videos:'🎬',trayectoria:'🎓'};
 
 /* ═══ B. ESTADO Y AYUDAS ═══ */
 const $=s=>document.querySelector(s);
