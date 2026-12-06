@@ -593,27 +593,39 @@ const SITIO = {
 
   // ── 5. VÍDEOS (enlace de YouTube o archivo .mp4 en media) ────
   videos: [
-    { etiqueta: "Conferencia", fecha: "2026-02",
-      titulo_es: "Indoor dolux", titulo_en: "Outdoor ametic",
-      texto_es: "Camet lorex ipsun sitamet", texto_en: "Tecum dolor ipsin loremsum",
-      enlace: "", archivo: "", imagen: "" },
+    { etiqueta: "Conferencia", fecha: "",
+      titulo_es: "", 
+      titulo_en: "",
+      texto_es: "", 
+      texto_en: "",
+      enlace: "", 
+      archivo: "", imagen: "" },
 
-    { etiqueta: "Entrevista", fecha: "2025-10",
-      titulo_es: "Lorex tecum", titulo_en: "Ipsin camet",
-      texto_es: "Sitamet ipsun dolux indoor", texto_en: "Loremsum ametic dolor outdoor",
-      enlace: "", archivo: "", imagen: "" }
+    { etiqueta: "Entrevista", fecha: "",
+      titulo_es: "", 
+      titulo_en: "",
+      texto_es: "", 
+      texto_en: "",
+      enlace: "", 
+      archivo: "", imagen: "" }
   ],
 
   // ── 6. TRAYECTORIA: formación, docencia, experiencia ─────────
   trayectoria: [
-    { etiqueta: "Docencia", fecha: "2020",
-      titulo_es: "Tecum ipsun", titulo_en: "Lorex sitamet",
-      texto_es: "Dolux camet indoor tecum", texto_en: "Ametic dolor outdoor ipsin",
-      enlace: "", archivo: "", imagen: "" },
+    { etiqueta: "Docencia", fecha: "",
+      titulo_es: "", 
+      titulo_en: "",
+      texto_es: "", 
+      texto_en: "",
+      enlace: "",
+      archivo: "", imagen: "" },
 
-    { etiqueta: "Formación", fecha: "2010",
-      titulo_es: "Camet dolux", titulo_en: "Ipsin tecum",
-      texto_es: "Lorempsur sitamet ipsun lorex", texto_en: "Loremsum ametic dolor camet",
-      enlace: "", archivo: "", imagen: "" }
+    { etiqueta: "Formación", fecha: "",
+      titulo_es: "", 
+      titulo_en: "",
+      texto_es: "", 
+      texto_en: "",
+      enlace: "", 
+      archivo: "", imagen: "" }
   ]
 };
