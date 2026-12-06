@@ -345,20 +345,7 @@ const SITIO = {
       enlace: "", archivo: "", imagen: "" }
   ],
 
-  // ── 6. PROPUESTAS Y COMENTARIOS ──────────────────────────────
-  propuestas: [
-    { etiqueta: "Propuesta", fecha: "2026-04",
-      titulo_es: "Sitamet camet", titulo_en: "Lorex dolux",
-      texto_es: "Ipsun tecum lorempsur dolux", texto_en: "Ametic ipsin outdoor camet",
-      enlace: "", archivo: "", imagen: "" },
-
-    { etiqueta: "Comentario", fecha: "2025-12",
-      titulo_es: "Dolux ipsun", titulo_en: "Tecum sitamet",
-      texto_es: "Camet indoor lorex ipsun", texto_en: "Dolor loremsum ipsin ametic",
-      enlace: "", archivo: "", imagen: "" }
-  ],
-
-  // ── 7. TRAYECTORIA: formación, docencia, experiencia ─────────
+  // ── 6. TRAYECTORIA: formación, docencia, experiencia ─────────
   trayectoria: [
     { etiqueta: "Docencia", fecha: "2020",
       titulo_es: "Tecum ipsun", titulo_en: "Lorex sitamet",
