@@ -33,7 +33,7 @@ const SITIO = {
     { nombre: "X",     enlace: "https://x.com/gfouce?s=11&t=o-3D02RnwDk66vuUs1JvpQ" },
     { nombre: "Threads",     enlace: "https://www.threads.com/@guillermofouce?invite=0" },
     { nombre: "Instagram",    enlace: "https://www.instagram.com/guillermofouce?srtk=MXgzejVkamN5ZGIxdw%3D%3D&utm_source=qr" },
-    { nombre: "YouTube",      enlace: "https://www.youtube.com" },
+  //{ nombre: "YouTube",      enlace: "https://www.youtube.com" },
     { nombre: "Facebook", enlace: "https://www.facebook.com/share/1CLbFWYnv3/?mibextid=wwXIfr" }
   ],
 
