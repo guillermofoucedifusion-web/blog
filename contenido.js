@@ -594,9 +594,9 @@ const SITIO = {
   // ── 5. VÍDEOS (enlace de YouTube o archivo .mp4 en media) ────
   videos: [
     { etiqueta: "Conferencia", fecha: "",
-      titulo_es: "", 
+      titulo_es: "Colaboración con feelink", 
       titulo_en: "",
-      texto_es: "", 
+      texto_es: "Aportación de un minuto a sa", 
       texto_en: "",
       enlace: "", 
       archivo: "", imagen: "" },
