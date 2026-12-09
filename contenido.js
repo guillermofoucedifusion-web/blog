@@ -583,9 +583,9 @@ const SITIO = {
   // ── 4. PRENSA ESCRITA ────────────────────────────────────────
   prensa: [
     { etiqueta: "Entrevista", fecha: "2/11/2026",
-      titulo_es: "Colaboraciones a lo largo de los añost", 
+      titulo_es: "Colaboraciones a lo largo de los años", 
       titulo_en: "Colaborations over the years",
-      texto_es: "Un listado de todas las colaboraciones y articulos de prensa que he hecho en toda mi carrerara", 
+      texto_es: "Un listado de todas las colaboraciones y articulos de prensa que he hecho en toda mi carrera", 
       texto_en: "A comprehensive list of all the collaborations and press articles I have been featured in throughout my career.",
       enlace: "", 
       archivo: "media/Listado de enlaces de colaboraciones a lo largo de los años.pdf", imagen: "" },
