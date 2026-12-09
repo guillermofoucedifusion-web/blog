@@ -601,29 +601,30 @@ const SITIO = {
       enlace: "", 
       archivo: "", imagen: "" },
 
-    { etiqueta: "Entrevista", fecha: "",
-      titulo_es: "", 
+    { etiqueta: "Entrevista", fecha: "2026-11-10",
+      titulo_es: "Fundación Psicología Sin Fronteras acompaña a vecinos, familias y equipos de intervención tras el accidente ferroviario de Urda", 
       titulo_en: "",
-      texto_es: "", 
+      texto_es: "Hola. Te comparto el trabajo que hemos hecho desde Fundación Psicología Sin Fronteras tras el accidente de Urda, activados por el Comisionado de Salud Mental del Ministerio de Sanidad. Hemos acompañado a las familias y a los equipos de emergencias y, sobre todo, a los vecinos y vecinas de Urda y Los Yébenes que fueron los primeros en llegar y sacar a gente de los vagones. Ellos ayudaron sin haberse preparado nunca para algo así, y eso se queda dentro cuando la emergencia termina.", 
       texto_en: "",
-      enlace: "", 
+      enlace: "https://fundacionpsf.org/atencion-psicologica-accidente-urda/", 
       archivo: "", imagen: "" }
+    
   ],
 
   // ── 6. TRAYECTORIA: formación, docencia, experiencia ─────────
   trayectoria: [
-    { etiqueta: "Docencia", fecha: "",
-      titulo_es: "", 
+    { etiqueta: "Docencia", fecha: "2015-2018; diciembre 2019-actualidad",
+      titulo_es: "Universidad Complutense de Madrid (UCM)", 
       titulo_en: "",
-      texto_es: "", 
+      texto_es: "Profesor asociado del Departamento de Psicología Social y Antropología. Impartición de asignaturas de grado y máster.", 
       texto_en: "",
       enlace: "",
       archivo: "", imagen: "" },
 
-    { etiqueta: "Formación", fecha: "",
-      titulo_es: "", 
+    { etiqueta: "Formación", fecha: "1996-06",
+      titulo_es: "Licenciatura en Psicología", 
       titulo_en: "",
-      texto_es: "", 
+      texto_es: "	Especialidad en Psicología Social. Universidad Complutense de Madrid.", 
       texto_en: "",
       enlace: "", 
       archivo: "", imagen: "" }
