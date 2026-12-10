@@ -23,7 +23,7 @@ const SITIO = {
     bio_en:   "José Guillermo Fouce Fernández holds a PhD in Social Psychology from the Complutense University of Madrid (UCM). He is a healthcare psychologist and university lecturer whose professional career brings together teaching, research, psychological intervention and public service management, underpinned by a strong commitment to human rights and social change. \n\nHe is an associate professor at UCM and president of the NGO Psicología sin Fronteras, where he promotes cooperation projects, psychosocial support and the protection of human rights. He currently serves as General Technical Coordinator for Health and Consumer Affairs at Getafe City Council. \n\nThroughout his career, he has worked in areas including emergency and disaster psychology, social intervention, mental health, addiction, migration, unwanted loneliness and historical memory. He has taken part in research and intervention projects in Spain and internationally, and has extensive teaching experience at several universities. \n\nHis academic and professional work is reflected in numerous books, scientific papers and specialist publications, as well as media contributions and participation in conferences, interviews and public outreach initiatives. \n\nGuided by a commitment to social justice, his work seeks to bring psychology closer to people’s real-life challenges and help build a fairer, more compassionate and caring society.",
     foto:     "media/foto facebook.jpeg",                       // ej: "media/foto.jpg"
     cv:       "",                       // ej: "media/curriculum.pdf"
-    email:    "guillermofouce.difusion@gmail.com",
+    email:    "gfouce@gmail.com",
     color:    "#800080"                 // color principal de la web
   },
 
