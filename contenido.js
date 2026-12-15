@@ -607,7 +607,7 @@ const SITIO = {
       texto_es: "Hola. Te comparto el trabajo que hemos hecho desde Fundación Psicología Sin Fronteras tras el accidente de Urda, activados por el Comisionado de Salud Mental del Ministerio de Sanidad. Hemos acompañado a las familias y a los equipos de emergencias y, sobre todo, a los vecinos y vecinas de Urda y Los Yébenes que fueron los primeros en llegar y sacar a gente de los vagones. Ellos ayudaron sin haberse preparado nunca para algo así, y eso se queda dentro cuando la emergencia termina.", 
       texto_en: "",
       enlace: "https://fundacionpsf.org/atencion-psicologica-accidente-urda/", 
-      archivo: "", imagen: "" }
+      archivo: "", imagen: "" },
 
     { etiqueta: "Entrevista", fecha: "2026-12-13",
       titulo_es: "FORO INTERNACIONAL DE PREVENCIÓN DEL SUICIDIO Y SALUD MENTAL", 
@@ -615,26 +615,25 @@ const SITIO = {
       texto_es: "Colaboración con el instituto de ciencia aplicada de México para habalr de la prevención e intervención psicologica y comunitaria en suicidio", 
       texto_en: "",
       enlace: "https://www.youtube.com/watch?v=f9_Tb1DajiA", 
-      archivo: "", imagen: "" }
+      archivo: "", imagen: "" },
 
-{ etiqueta: "Entrevista", fecha: "",
+  { etiqueta: "Entrevista", fecha: "",
       titulo_es: "SEMANA DE LA CIENCIA 2026. 19. El papel de la Psicología en grandes emergencias (Adamuz)", 
       titulo_en: "",
       texto_es: "", 
       texto_en: "",
       enlace: "", 
-      archivo: "", imagen: "" }
+      archivo: "", imagen: "" },
 
-{ etiqueta: "Entrevista", fecha: "",
+  { etiqueta: "Entrevista", fecha: "",
       titulo_es: "", 
       titulo_en: "",
       texto_es: "", 
       texto_en: "",
       enlace: "", 
-      archivo: "", imagen: "" }
+      archivo: "", imagen: "" },
     
   ],
-
   // ── 6. TRAYECTORIA: formación, docencia, experiencia ─────────
   trayectoria: [
     { etiqueta: "Docencia", fecha: "2015-2018; diciembre 2019-actualidad",
