@@ -609,7 +609,23 @@ const SITIO = {
       enlace: "https://fundacionpsf.org/atencion-psicologica-accidente-urda/", 
       archivo: "", imagen: "" }
 
-    { etiqueta: "Entrevista", fecha: "",
+    { etiqueta: "Entrevista", fecha: "2026-12-13",
+      titulo_es: "FORO INTERNACIONAL DE PREVENCIÓN DEL SUICIDIO Y SALUD MENTAL", 
+      titulo_en: "",
+      texto_es: "Colaboración con el instituto de ciencia aplicada de México para habalr de la prevención e intervención psicologica y comunitaria en suicidio", 
+      texto_en: "",
+      enlace: "https://www.youtube.com/watch?v=f9_Tb1DajiA", 
+      archivo: "", imagen: "" }
+
+{ etiqueta: "Entrevista", fecha: "",
+      titulo_es: "SEMANA DE LA CIENCIA 2026. 19. El papel de la Psicología en grandes emergencias (Adamuz)", 
+      titulo_en: "",
+      texto_es: "", 
+      texto_en: "",
+      enlace: "", 
+      archivo: "", imagen: "" }
+
+{ etiqueta: "Entrevista", fecha: "",
       titulo_es: "", 
       titulo_en: "",
       texto_es: "", 
