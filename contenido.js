@@ -608,6 +608,14 @@ const SITIO = {
       texto_en: "",
       enlace: "https://fundacionpsf.org/atencion-psicologica-accidente-urda/", 
       archivo: "", imagen: "" }
+
+    { etiqueta: "Entrevista", fecha: "",
+      titulo_es: "", 
+      titulo_en: "",
+      texto_es: "", 
+      texto_en: "",
+      enlace: "", 
+      archivo: "", imagen: "" }
     
   ],
 
