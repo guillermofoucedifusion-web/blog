@@ -622,15 +622,15 @@ const SITIO = {
       titulo_en: "",
       texto_es: "", 
       texto_en: "",
-      enlace: "", 
+      enlace: "https://youtu.be/lT4w_JUV_Ls?si=SAFBSxZh9qp49Huo", 
       archivo: "", imagen: "" },
 
   { etiqueta: "Entrevista", fecha: "",
-      titulo_es: "", 
+      titulo_es: "SEMANA DE LA CIENCIA 2026. 18. Cómo identificar la manipulación en sectas y pseudociencias.", 
       titulo_en: "",
       texto_es: "", 
       texto_en: "",
-      enlace: "", 
+      enlace: "https://youtu.be/1PBktuXFadw?si=S23iAqfmKG6XkdSw", 
       archivo: "", imagen: "" },
     
   ],
