@@ -1148,7 +1148,7 @@ const SITIO = {
       enlace: "",
       archivo: "", imagen: "" },
 
-    { etiqueta: "Formación", fecha: "Sin fecha",
+    { etiqueta: "Formación", fecha: "",
       titulo_es: "Prevención de riesgos laborales",
       titulo_en: "Occupational risk prevention",
       texto_es: "Nivel básico, Ibermutuamur (30 horas).",
