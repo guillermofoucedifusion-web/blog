@@ -642,6 +642,14 @@ const SITIO = {
       archivo: "", imagen: "" },
 
     { etiqueta: "Entrevista", fecha: "",
+      titulo_es: "Entrevista de actualidad de Guillermo", 
+      titulo_en: "Guillermo’s Current Affairs Interview",
+      texto_es: "", 
+      texto_en: "",
+      enlace: "", 
+      archivo: " media/Entrevista de actualidad de Guillermo.pdf", imagen: "" },
+
+  { etiqueta: "Entrevista", fecha: "",
       titulo_es: "", 
       titulo_en: "",
       texto_es: "", 
