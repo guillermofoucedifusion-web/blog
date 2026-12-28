@@ -634,6 +634,14 @@ const SITIO = {
       archivo: "", imagen: "" },
 
     { etiqueta: "Entrevista", fecha: "",
+      titulo_es: "🎙️ ¡Nuevo episodio de Madrid Currante, el podcast de UGT Madrid!", 
+      titulo_en: "🎙️ New episode of Madrid Currante, the UGT Madrid podcast!",
+      texto_es: "Cuarto episodio, dedicado a los riesgos psicosociales y la salud mental en el trabajo. Hablamos de una cuestión fundamental: el estrés, la presión y las condiciones laborales también afectan a nuestra salud.", 
+      texto_en: "The fourth episode focuses on psychosocial risks and mental health in the workplace. We discuss a fundamental issue: stress, pressure and working conditions also have an impact on our health.",
+      enlace: "", 
+      archivo: "", imagen: "" },
+
+    { etiqueta: "Entrevista", fecha: "",
       titulo_es: "", 
       titulo_en: "",
       texto_es: "", 
@@ -649,6 +657,14 @@ const SITIO = {
       titulo_en: "Complutense University of Madrid (UCM)",
       texto_es: "Profesor asociado del Departamento de Psicología Social y Antropología. Impartición de asignaturas de grado y máster.",
       texto_en: "Associate Professor in the Department of Social Psychology and Anthropology, teaching undergraduate and master’s courses.",
+      enlace: "",
+      archivo: "", imagen: "" },
+
+    { etiqueta: "Docencia", fecha: "",
+      titulo_es: "Mi aportación a Feelink",
+      titulo_en: "My Contribution to Feelink",
+      texto_es: "",
+      texto_en: "",
       enlace: "",
       archivo: "", imagen: "" },
 
