@@ -648,6 +648,14 @@ const SITIO = {
       texto_en: "",
       enlace: "", 
       archivo: " media/Entrevista de actualidad de Guillermo.pdf", imagen: "" },
+    
+  { etiqueta: "Entrevista", fecha: "",
+      titulo_es: "Intervención en los accidentes de Urda", 
+      titulo_en: "Intervention in the Urda Accidents",
+      texto_es: "", 
+      texto_en: "",
+      enlace: "", 
+      archivo: "media/Intervención en los accidentes de Urda.mp4", imagen: "" },
 
   { etiqueta: "Entrevista", fecha: "",
       titulo_es: "", 
