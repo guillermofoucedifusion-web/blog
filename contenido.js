@@ -654,17 +654,12 @@ const SITIO = {
       titulo_en: "Intervention in the Urda Accidents",
       texto_es: "", 
       texto_en: "",
-      enlace: "", 
+      enlace: "https://youtu.be/CYVC-JAYqgk", 
+      enlace: "https://youtu.be/DA7B-3JTHwE", 
       archivo: "media/Intervención en los accidentes de Urda.mp4",
       archivo: "media/Intervención en Urda 2.mp4", imagen: "" },
     
-  { etiqueta: "Entrevista", fecha: "",
-      titulo_es: "", 
-      titulo_en: "",
-      texto_es: "", 
-      texto_en: "",
-      enlace: "", 
-      archivo: "", imagen: "" },
+  
     
   ],
   // ── 6. TRAYECTORIA: formación, docencia, experiencia ─────────
